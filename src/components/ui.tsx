@@ -25,14 +25,13 @@ export function Shot({ slug, sizes, from = "zip", wait = 0, className = "", focu
   );
 }
 
-/** Opening of every inner page: words on one side, a tall photo on the other, and a helix turning on the seam. */
+/** Opening of every inner page: one wide photo that fades into the words, with a helix lying along the bottom edge. */
 export function PageHero({ title, lead, photo, focus, code, children }: { title: string; lead: string; photo: string; focus?: string; code?: string; children?: ReactNode }) {
   return (
     <section className="top">
-      <div className="top-photo"><div data-parallax="-0.08"><Photo slug={photo} sizes="(max-width: 899px) 100vw, 62vw" priority focus={focus} /></div></div>
-      <HelixStage className="top-helix is-wide" text={`${code ?? title} `} drag />
-      <HelixStage className="top-helix is-phone" axis="x" text={`${code ?? title} `} />
+      <div className="top-photo"><div data-parallax="-0.08"><Photo slug={photo} sizes="100vw" priority focus={focus} /></div></div>
       <div className="wrap"><div className="top-copy"><h1>{title}</h1><p>{lead}</p>{children}</div></div>
+      <HelixStage className="top-helix" axis="x" text={`${code ?? title} `} speed={0.25} />
     </section>
   );
 }

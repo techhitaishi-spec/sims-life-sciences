@@ -11,7 +11,7 @@ export const metadata: Metadata = { title: "Courses", description: "B.Sc, B.Com 
 export default function Courses() {
   return (
     <>
-      <PageHero title="Courses" lead="Nine bachelor's degrees and two master's degrees, all on the semester system." photo="labs/reading-the-tube" focus="70% 40%" code="COURSES" />
+      <PageHero title="Courses" lead="Nine bachelor's degrees and two master's degrees, all on the semester system." photo="students/four-at-the-bench" focus="55% 40%" code="COURSES" />
       <section className="sec"><div className="wrap duo">
         <div data-reveal="left"><h2>What did you study?</h2><p>Pick your 10+2 group, or your degree, to see what fits. The office will confirm it against the current university rules.</p></div>
         <div data-reveal="right"><CourseFinder /></div>
