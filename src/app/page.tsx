@@ -4,6 +4,7 @@ import { HelixStage } from "@/components/HelixStage";
 import { HomeHero } from "@/components/HomeHero";
 import { NameInDna } from "@/components/NameInDna";
 import { Photo } from "@/components/Photo";
+import { PhotoDna } from "@/components/PhotoDna";
 import { Replication } from "@/components/Replication";
 import { Button, delay, Shot, Tour } from "@/components/ui";
 import { bachelors, masters } from "@/data/courses";
@@ -13,6 +14,11 @@ const shots = [
   { name: "Chemistry lab", slug: "students/four-at-the-bench", focus: "45% 40%" },
   { name: "Computer lab", slug: "computing/one-screen", focus: "70% 40%" },
   { name: "On campus", slug: "campus/friends-by-the-palm", focus: "45% 40%" },
+];
+const says = [
+  { text: "Biotechnology, food science, computing and commerce, together on one campus in Guntur.", by: "Eleven courses" },
+  { text: "Grow a culture, test a sample, write a program. You learn each one by doing it yourself.", by: "In the laboratories" },
+  { text: "Walk through the labs and ask us anything before you apply.", by: "Visit the college" },
 ];
 const paths = [
   ["Laboratories", "Hospitals, diagnostic centres and medicine makers need people who can run a test and trust the result."],
@@ -39,6 +45,8 @@ export default function Home() {
           <div data-reveal="right" style={delay(240)}><dt>ANU</dt><dd>affiliated to Acharya Nagarjuna University</dd></div>
         </dl>
       </div></section>
+
+      <PhotoDna says={says}><Button href="/admissions">Get started now</Button></PhotoDna>
 
       <Replication />
 

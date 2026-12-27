@@ -9,6 +9,7 @@
     "start": "next start",
     "typecheck": "tsc --noEmit",
     "photos": "node scripts/optimize-photos.mjs",
+    "mosaic": "node scripts/build-mosaic.mjs",
     "test:site": "node scripts/check-site.mjs"
   },
   "dependencies": {

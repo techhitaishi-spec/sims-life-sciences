@@ -30,6 +30,8 @@ Open http://localhost:3000. Vercel needs no special settings.
 
 Site photos were copied from the college's own photo folder. The originals are not stored here. To add one, list it in `photo-catalog.json` and run `npm run photos -- /path/to/originals`.
 
+The DNA made of photos on the home page uses 100 small squares, listed in `scripts/mosaic.json` and packed by `npm run mosaic -- /path/to/originals`. The messages in front of it are `says` in `src/app/page.tsx`; use student quotes there only when they are real and the student has agreed.
+
 ## Enquiry forms
 
 Forms check every field. To deliver them by email, set the values from `.env.example` in Vercel (Settings, Environment Variables). Until then the visitor is told plainly that nothing was sent, and is offered a ready-written email instead.
