@@ -16,7 +16,7 @@ export function Footer() {
       <HelixStage axis="x" className="foot-helix" speed={0.25} roll={0.002} />
       <div className="wrap foot-in">
         <div className="foot-brand">
-          <Link href="/" aria-label={`${site.name}, home`}><img src="/sims-crest.webp" width={42} height={56} alt="" loading="lazy" /><span><b>SIMS</b>College of Life Sciences</span></Link>
+          <Link href="/" aria-label="SIMS Life Sciences, home"><img src="/sims-crest.webp" width={42} height={56} alt="" loading="lazy" /><span><b>SIMS</b> Life Sciences</span></Link>
           <ul>
             <li><a href={site.phones[0].href}><Icon name="phone" size={16} />{site.phones[0].label}</a></li>
             <li><a href={`mailto:${site.email}`}><Icon name="mail" size={16} />{site.email}</a></li>
@@ -25,7 +25,7 @@ export function Footer() {
         </div>
         {columns.map((col) => <nav key={col.title} aria-label={col.title}><h2>{col.title}</h2><ul>{col.links.map(([label, href]) => <li key={href}><Link href={href}>{label}</Link></li>)}</ul></nav>)}
       </div>
-      <div className="foot-end"><div className="wrap"><p>© {new Date().getFullYear()} {site.name}, {site.group}</p><a href={site.groupUrl} target="_blank" rel="noreferrer">SIMS Group website</a></div></div>
+      <div className="foot-end"><div className="wrap"><p>© {new Date().getFullYear()} SIMS Life Sciences, {site.group}</p><a href={site.groupUrl} target="_blank" rel="noreferrer">SIMS Group website</a></div></div>
     </footer>
   );
 }
