@@ -1,0 +1,443 @@
+{
+ "students/four-at-the-bench": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAACwAQCdASoQAAsAA4BaJbAC7ADrrgQAAP7zq+LaY7hB6yOhALXajfz4Uwi1YAg7ll3fSaj7r1WgVOzJmq5u9ENphEt3fUvTiyWmncS1HstkBdp+6iYYVVgbpudmuyRoCLvgLfQaHQAAAA=="
+ },
+ "labs/biology-lab": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAQCdASoQAAsAA4BaJZQC7AEOzlhjNwAA/utqGV+FSFupqvd5YOnITtcx0Pgo58wF3omY68QWoZ0k38MkHcp6qLoUgXPLYrYtd7knzXBRfgyAKUd5+w9kAAA="
+ },
+ "computing/one-screen": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAQAgCdASoQAAsAA4BaJagC7IExgpxs2L8YAP7HdeufcIA9hXOl4+77u4NMOjN4ZEYOdZk+cPN1SzUHdZxXq3yMACITIi+KgVdIWJJ8CI89XACgUDNV4j/q3CUIrtxED1yEYAAA"
+ },
+ "campus/friends-by-the-palm": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAQAgCdASoQAAsAA4BaJQBOgMWgu4TUEy3AAP7NFK3m2NRxnAkzgISpcAvt4olaHK2vUfP4WbOgu8Xb02L8Dk0QUVx+PgOOrI3xGaOb0d1ZZr4mLqfJHSYDWXo/4QWM2DO5GO6HyEkJeUCAsAA="
+ },
+ "labs/microbiology-bench": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAQCdASoQAAsAA4BaJYgAAs9Y/X6gAAD+2Dz5wqIwdDkdkjUI2N0bH/XYwR7PXeMQzOvpxkFeLPCRfCSup515VxKZidP9JfUbB8AA"
+ },
+ "labs/petri-dishes": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAAAQAgCdASoQAAsAA4BaJbACdAD5bTaCCPcwAP7O9BPSDfqJb50HCpLgxpHkoprLm4jWC7wv/i37Xj7+ckZLhYhBEGlAAA=="
+ },
+ "labs/laminar-flow-lesson": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAACQAgCdASoQAAsAA4BaJbACdAf6tmZ2gRTJeSLMAAD+3vDD7tBsf3ric4vklEDd5MRYVN8Xy7cOSROOQxld1kBtqxBjFXy6Csf0MgBmfAxRz5HNGxbpEDp6IoDcHmdg76QKujZYFwAAAA=="
+ },
+ "labs/laminar-flow-cabinet": {
+  "w": 1600,
+  "h": 2400,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADwAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JQBOgA9WW0zxmoa3XcexIAPdNS0F0OkeqCSYX6A0f0UIsXkA3swbi/ZZAq3cAWtyzOFdeWRrFzZHYrJ2qjnc2KqFVZou8vXmPtniab7dhmiYYg1HxvsDsFABI00AA"
+ },
+ "labs/reading-the-tube": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQAgCdASoQAAsAA4BaJbAC7AELxlyISUwAAP7t4bRhpTP/rCjFeg5jFf3elY5TS86OJdCUihN1xHwwtroDt+YKnwvrO7qEh08rqT6MlnjXY/JSoHQ5Gqq/SnwAAA=="
+ },
+ "labs/test-tube-lesson": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAACwAQCdASoQAAsAA4BaJbAC7ADV/2qQAP7wr0FdLZShHVuwXkTzV3CL25yww9HF5fELobddAv0FVPJEX6VFc4FO2TA7bd5dao17EVmDVNmjKbrpVbGKpOQTsemFvPCp4ODbCEAA"
+ },
+ "labs/three-heating-tubes": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAABQAgCdASoQAAsAA4BaJQBWAMYT5M3uM7x19gAA/tghum8PUYNWMW42ofj1GuOX3Y071cUNWZ0HqJh/88My5yeAjYE5cO9U+0c+0eoFL40jEUT57o5R+t6hSg3Sqi3L8l7Cl33eTHXhUX4By4IObwQYtoACHwvI9jQAAA=="
+ },
+ "labs/checking-together": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAwAgCdASoQAAsAA4BaJbACdAYw7iqQwP4aWgD+4KuXvlFLNvTIs799muJSyxtSV86TT6UWNOohVVaQ59bNLLnvI2LJL3REZhOgSZlk0OxvFbkhIGnPyaHBh4XpWYN0AAA="
+ },
+ "labs/mortars": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAQCdASoQAAsAA4BaJZgCdADhRdqmAAD+1z7q/GkWb3xd4rkRq2plr0rymu9ptsaPRS11PYMWB1X18j+beRmxKEyygAAA"
+ },
+ "labs/glassware": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAQCdASoQAAsAA4BaJZgCdAC9vZumb4AA+XcRWo25+31p8tySQ7dAioPvr2bx9XZNe1XO2WcKrMc2tJYmoJeXXFCu0vHwNWq2UoHlsgkYk/LUE5EyygAA"
+ },
+ "labs/volumetric-flasks": {
+  "w": 1600,
+  "h": 2400,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAACwAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JYgCdABeDlINdIb2oAAD+vjpzhe6n1P87uzvxebBUKs6e6wdyxmbrqqnmxKE3YXQTdY86ldxKyb9Qa4/lAvsMd+lk64xgCyOtewvhEAA="
+ },
+ "biology/specimen-jars": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoQAAsAA4BaJbACdAENeeeul0AA/myLSqZjrehgOX8E1mBBpDWiq1V3VuBlB+keaPfx6MtHrO5cbYXn7hjWmR+DZI0lJPzYRsAAAA=="
+ },
+ "biology/skull-lesson": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAwAgCdASoQAAsAA4BaJYwC7AYvNVJ7d3bwAAD+1esytSZbgfRj6VctpFWFCNgrh3yeXL8UBWQ5gHdWuxtPzkMdTt5MpTapqE3Ue67qyum/hUJabKJ9j0FmZ9Cxv/AA"
+ },
+ "biology/organ-models": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoQAAsAA4BaJYgCdAELHBP5T4AA/sX9UR6i4Ita+Fvl1q/0n8hV1+cfsPjMbp5PTtYbgXs4l99lUsl6GbYkOUlCflyQAA=="
+ },
+ "biology/skeleton-lesson": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAQAgCdASoQAAsAA4BaJQBOgMXD1RVl51m4AP7uw8h8Q+j5sltR7R+zCU0PBN7/vZaQcuEL/1dWLx4Suq6k5bT9YfUpg/z6m84xSPoMsZxH3dVOyn3UVmzxwoBBbt//AAA="
+ },
+ "computing/computer-lab": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoQAAsAA4BaJQBOgMW54TzZ3JlgAP7oQ0dKy5xfD6ZrGOCieg+gcWrhAH/sPbZUR208p4hR4CayCUj03/ugbOdTpjYp80QQ6kJst7lxicqcQIAA"
+ },
+ "computing/side-by-side": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAwAgCdASoQAAsAA4BaJbACdAYulMIEfPEAAAD+eKtlI0EYmfnvZoaKWKMjgm96cjvXF2/5griEuY8cpdCeBvG2n166W+WVNoKjpX5XeK0HjIiNjBG8p5vIB5utHm06XovcswgZYAA="
+ },
+ "computing/three-on-a-laptop": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAABwAgCdASoQAAsAA4BaJaACdAYuRnWfaDBmxNwAAP6rAX8eTtxhdhdlc98srI9P7BGRp3Bc+e5v5EfqGuVrIyC5xkvP41E0YZ/lkIWhPTIF/1FQDUeN1V+RdID4guNuYpq/rHeUV+SyE4C5qChLs8AA"
+ },
+ "computing/teacher-in-the-lab": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAwAgCdASoQAAsAA4BaJZQCdAYtzv1q6PyK3AD+6u2lvrgr3TzBfOKtbDvTZJrcSFEcS57jqw3m0h6T+N5yLETL2/1fTiWHpCCQ3kiiNXskaaOZdboDVmZAtwAAAA=="
+ },
+ "classes/biuret-method": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAQCdASoQAAsAA4BaJbACdAEO5FRQEDgA/pUIcl469XFgCgCDXdk1VxG4YzydY9hCs1rvEIr/Z5BKQNwfrXbe8Zy6RMHbAXjPMTL9YEz881S1ArWPKAAA"
+ },
+ "classes/urea-cycle": {
+  "w": 1600,
+  "h": 2400,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAABQAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JTK3J2ZJxHUIOAAD+3MrSzF5TaFEMejDm8HbatxNz+P4buNxDFabUn0mQWN/Ub+eu0l/952AAAA=="
+ },
+ "classes/lecture-hall": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADQAQCdASoQAAsAA4BaJZwCsACkH7LzwAD+39nEWwlF7M3LM4lmP9v7H1ldrbeDjTiEs47dtWSn5Kb3eW0mblrxeZvM5VNfbBTg5MI1RIoXynGCRQ7JJH0cxwAAAA=="
+ },
+ "classes/at-the-blackboard": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAABQAgCdASoQAAsAA4BaJYwCdAYwnUOqwQu74AAA/soAw51Bxd4QGh3DrvidGDYNGJx9GJcXc3AEmTH71TnHbeYxJvVKS+lX0fKeh4Z4fHLk3mv7PQlFjib6hkW7KPD+X0dzjZAoAAA="
+ },
+ "classes/working-together": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABQAgCdASoQAAsAA4BaJZQCdAYvXkj1lbjQmYgA/sj/THaz6ZykkyNgPng8ikzEN6/rJVVklkfBp5bCWxeK5bYxUlDbfJ+vhPw3QX4f7fB/OuuwVNVhRx8cxu2zkHlWdL65dwAA"
+ },
+ "classes/taking-notes": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAABwAgCdASoQAAsAA4BaJZQC7AYvD2t5PrkJrEoAAPzYC+WSLV+XNOCTwOBoeFaqXjZC730ZV3lNRMBlp4hRSv/WvSc5DTWhHPRznhQAehRZu+JvDMRzzKdDzpk7qxG3jR6UL9QCIZgAAA=="
+ },
+ "garden/green-cover": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAQCdASoQAAsAA4BaJZgCdADuNot7AAD+jgFJ1e/LvZ/bCtR1BYYYTGfBr1o/zpOV9GX0JKP1ij7zrOqwT+Ggb80CvWofuNXnwAAA"
+ },
+ "garden/smile-in-the-garden": {
+  "w": 1600,
+  "h": 2400,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAAAwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JaACdMoACTXjQhsfF824GqAAA/dCycTRiCACFAlwzk6TU8idhN6yTYaf4hPeIZz5QB1YtOjjfigqXrIq8P+0ESVZai8FtycNfUrqDYXOpulZau1r3oO1es6IeOe/lBzxXmgH3MEsc9aPyUOCadoAjyEGIojCToAA="
+ },
+ "garden/potting": {
+  "w": 1600,
+  "h": 2400,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAACQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JagCdAdwLfhavXetj/3zVEOKa6+QA/lSNC95cWQsOCkaZQwZkqZpn6ao+dPiZwFccACRpmjXyfRgtntkvVPhC3qbREoSiYdKrCgfBxibBthqOyLzEsZs4aOPUucEGrVrca1lwiOt1WI94NJP1U8QAgCoFZ1a/J1Rn0qt/ATH3vo9RWC2jK6xuQdlk1GotHanKkerG+g4LqSWKcAA="
+ },
+ "garden/watering-the-palm": {
+  "w": 1600,
+  "h": 2400,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAAAwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZgCdAywBELg0jYuBMzjhWqAA4nAUnhDWLC6SeuHg5YoIpTHv1c10YNtUwb28HAB8Q7ykPP93EQA2/ipp72JyTL6OFJA3nRbl7C1SVwA8kAQyBq9X01ULeLnxQc6gq68OaLYKU/zPV6yfrhjvDzVvfKwhE+hx6W261W4A3pT+JYKlWgnbGY4tYAAAAA=="
+ },
+ "garden/collecting-leaves": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAACwAQCdASoQAAsAA4BaJagCdAEfG6dQAP38TiIiw/8J1oj/ng81EO0VBaF7rOi46x2e3r0BxRHxqD/vuEKfo5wbuOlS/u4ohZbO770qnXj5AYj/CwR1egAA"
+ },
+ "campus/morning-walk": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAABwAgCdASoQAAsAA4BaJYwCw7fwIuQy4fkhlWJAAP5pTtz1duw6tbr/VSFR+jiCIvMVduflcp28GfIMw8dJ5FRDasp/8M0yXsDxDGEb4YrG3E2hUOOoSMyP+m2NlSvtgAA="
+ },
+ "campus/laughing-over-notes": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAABwAgCdASoQAAsAA4BaJYwCw7YvhdZV4W84gpoAAP5LVnKozLX5HZfjo/h51LfMTG6qzW0MxWBu8G1UPqM2vu7K+OEF7GEUo7ahLLqhMz4lHIX4WV0uEuGJrC/ktYxXIo5xApkiYfScAAAA"
+ },
+ "campus/between-buildings": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoQAAsAA4BaJYwAD46qWUhbyTgAAP7uV3vweRzWmBK36mjfYVmE/CXLI+VzY0MTfoBnqd4Qf49UA/gCVPwyTury/tmEhFVTZlCXJ+fXgHi+gAAA"
+ },
+ "campus/on-the-way": {
+  "w": 1600,
+  "h": 2400,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAAAwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZQDG9CG9bGps0gIDtHmt2oAA/thdxQCsNbM48+dY/Tlkqd2v+TeXSvs5/RMugdFc/VErwAjuVgydK0cHeFXj7upQ3qw1soc9Ni8oPUNTq1mOtKQjDRHtTAIzjgOmB9A1yUPqgCuIOuhv5vZeY8AA"
+ },
+ "students/four-in-blazers": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAABQAgCdASoQAAsAA4BaJQBdgMW5tp+lGe6p3YAA/sRnEOixrUe1jwiw3gYqGSmnHBjd6h4Yx7+VK6kkTGG8cy6aXdGeoqgKLCdIUvR5hUp8p9QB7kEOEYVJSAnlkO9ezttw25dmmAAAAA=="
+ },
+ "students/ready": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAABwAgCdASoQAAsAA4BaJYgCdAYvDoD/c7pA7WWAAP7t6Gut+UtNWZu7XRRbnF5T/kGP/eR1Vsrwrl8aLNr8QlkeZuH12GhYhyPLRwlceZgWFWMbbBh5WHHaBGqD5HKM2U5xVZpduKw0/HSd0ClgAA=="
+ },
+ "people/faculty-group": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAABwAgCdASoQAAsAA4BaJQBdj+AQWZXOZTPKSuxQAP73IKrp6c3RY9Z0HVAHt/No5vwRiSbZZOTBUCbwoyJ579x/kZL0pc/0SbDfagDeJ8H023ItVj9iaR8SFFHyRo6CnOonA3vcCnymtaKMoAA="
+ },
+ "people/faculty-meeting": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAABQAgCdASoQAAsAA4BaJbACdAYqNjZvteBb3IAA/vU5C8KbqFWSW9NqB234yf3qm1iSnjw0EWWK2lXD6zc7BsxiD5H/uNOPUkrHEvKWzSStHLmutJ11NtOZUOLr0iQtwjjKEpzX58AAAA=="
+ }
+}
